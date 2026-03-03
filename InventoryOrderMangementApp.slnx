@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BLL_Layer/BLL_Layer.csproj" Id="b9a6722c-cd21-41e2-af2a-8df95101853a" />
+  <Project Path="DALayer/DAL_Layer.csproj" Id="b621383d-4972-490a-aae5-36521e0672ee" />
+  <Project Path="InventoryOrderMangementApp/PresentationLay.csproj" />
+</Solution>
